@@ -1,0 +1,46 @@
+﻿Created By AccessData® FTK® Imager 3.1.2.0 
+
+Case Information: 
+Acquired using: ADI3.1.2.0
+Case Number: 1
+Evidence Number: 02
+Unique Description: Hash Test
+Examiner: Abinaya
+Notes: 
+
+--------------------------------------------------------------
+
+Information for C:\Users\Abinaya\OneDrive\Documents\FTK TEST !\image B.ad1:
+[Computed Hashes]
+ MD5 checksum:    289be79d9580d8a53745c6d9cd8a1634
+ SHA1 checksum:   892a7d859831baeaaf00749e5cc017425ee9591a
+
+Image information:
+ Acquisition started:   Tue Nov 11 13:33:00 2025
+ Acquisition finished:  Tue Nov 11 13:33:00 2025
+ Segment list:
+  C:\Users\Abinaya\OneDrive\Documents\FTK TEST !\image B.ad1
+
+Image Verification Results:
+ Verification started:  Tue Nov 11 13:33:00 2025
+ Verification finished: Tue Nov 11 13:33:00 2025
+ MD5 checksum:    289be79d9580d8a53745c6d9cd8a1634 : verified
+ SHA1 checksum:   892a7d859831baeaaf00749e5cc017425ee9591a : verified
+
+Image Verification Results:
+ Verification started:  Tue Nov 11 13:45:53 2025
+ Verification finished: Tue Nov 11 13:45:53 2025
+ MD5 checksum:    289be79d9580d8a53745c6d9cd8a1634 : verified
+ SHA1 checksum:   892a7d859831baeaaf00749e5cc017425ee9591a : verified
+
+Image Verification Results:
+ Verification started:  Tue Nov 11 13:47:24 2025
+ Verification finished: Tue Nov 11 13:47:24 2025
+ MD5 checksum:    289be79d9580d8a53745c6d9cd8a1634 : verified
+ SHA1 checksum:   892a7d859831baeaaf00749e5cc017425ee9591a : verified
+
+Image Verification Results:
+ Verification started:  Tue Nov 11 13:48:58 2025
+ Verification finished: Tue Nov 11 13:48:58 2025
+ MD5 checksum:    289be79d9580d8a53745c6d9cd8a1634 : verified
+ SHA1 checksum:   892a7d859831baeaaf00749e5cc017425ee9591a : verified
